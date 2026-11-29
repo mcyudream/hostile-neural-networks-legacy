@@ -1,23 +1,23 @@
 # Hostile Neural Networks Legacy
 
 [![CI](https://github.com/mcyudream/hostile-neural-networks-legacy/actions/workflows/ci.yml/badge.svg)](https://github.com/mcyudream/hostile-neural-networks-legacy/actions/workflows/ci.yml)
-[下载发行版](https://github.com/mcyudream/hostile-neural-networks-legacy/releases/tag/v6.5.1-cleanroom.4) · [界面对照与截图](docs/UI.md) · [自定义模型](docs/CUSTOM-MODELS.md) · [验收记录](LEGACY-VERIFICATION.md)
+[下载发行版](https://github.com/mcyudream/hostile-neural-networks-legacy/releases/latest) · [界面对照与截图](docs/UI.md) · [自定义模型](docs/CUSTOM-MODELS.md) · [验收记录](LEGACY-VERIFICATION.md)
 
 ![Hostile Neural Networks Legacy 展示插画](branding/cover.png)
 
 <!-- legacy-overview:start -->
 把 **Hostile Neural Networks 6.5.1** 的生物数据模型、模拟生产和战利品制造带到 **Minecraft 1.12.2**。通过击杀训练模型，再用 FE 和预测矩阵自动生产生物预测及战利品；数据中心可同时处理 25 个模型。
 
-当前正式版 **`6.5.1-cleanroom.4`** 修复终极模拟室在小窗口下的背包点击错位、扩展机器背包贴图及 JEI 遮挡，见 [界面修复与截图](docs/UI.md)。新增不依赖 AE2 的 [通用机器控制 API](docs/AUTOMATION-API.md)，供独立 AE2S / Supergiant 附属接入。
+**`6.5.1-cleanroom.5`** 将战利品制造器的 JEI 配方按模型合为一页，修复模型与预测产物的查询，并随服务端同步刷新配方。详见 [本版更新说明](docs/releases/6.5.1-cleanroom.5.md)。独立 AE2S / Supergiant 附属可通过 [通用机器控制 API](docs/AUTOMATION-API.md) 接入。
 
 已并入 **Extra HNN 2.2.5**：四目标完美模型、融合室、模型模拟器、三种升级卡、设定卡、V1～V4 终极模拟室与终极制造器，以及可选血魔法**数字化苦难之井**。完整参数、操作流程、1.12 配方替代与授权见 [扩展玩法说明](docs/EXPANSION.md)。
 
-保留龙之研究、热力基本、匠魂和血魔法的六个可选模型，见 [联动说明](docs/INTEGRATIONS.md)。正式 Cleanroom 0.4.0 的四组生产包验收记录见 [LEGACY-VERIFICATION.md](LEGACY-VERIFICATION.md)，安装包与源码包见 [GitHub Releases](https://github.com/mcyudream/hostile-neural-networks-legacy/releases/tag/v6.5.1-cleanroom.4)，CI 发布状态见 [PUBLICATION.md](PUBLICATION.md)。
+保留龙之研究、热力基本、匠魂和血魔法的六个可选模型，见 [联动说明](docs/INTEGRATIONS.md)。正式 Cleanroom 0.4.0 的四组生产包验收记录见 [LEGACY-VERIFICATION.md](LEGACY-VERIFICATION.md)，安装包与源码包见 [GitHub Releases](https://github.com/mcyudream/hostile-neural-networks-legacy/releases)，CI 发布状态见 [PUBLICATION.md](PUBLICATION.md)。
 
 ## 下载与安装
 
 1. 安装 **Minecraft 1.12.2、Cleanroom 0.4.0 正式版（无 `-alpha`）和 Java 25**。
-2. 从 [GitHub Releases](https://github.com/mcyudream/hostile-neural-networks-legacy/releases/tag/v6.5.1-cleanroom.4) 下载 **`hostile-neural-networks-legacy-6.5.1-cleanroom.4.jar`**，放入客户端和服务器的 `mods/`。
+2. 从 [GitHub Releases](https://github.com/mcyudream/hostile-neural-networks-legacy/releases/latest) 下载 **`hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar`**，放入客户端和服务器的 `mods/`。
 3. 更新时替换本项目旧 jar。`-sources.jar` 是源码包，`-mcp.jar` 是开发产物，均不作为游戏安装文件。
 
 | 项目 | 要求 / 标识 |
@@ -166,16 +166,16 @@ model_tiers/basic.json                          → hostilenetworks:basic
 
 ## 正式基线验收
 
-当前源码 `6.5.1-cleanroom.4` 使用实际生产 jar、原版 Minecraft 和官方运行库，在 **Cleanroom 0.4.0 正式版 / Java 25** 上完成以下验收：
+当前源码 `6.5.1-cleanroom.5` 使用实际生产 jar、原版 Minecraft 和官方运行库，在 **Cleanroom 0.4.0 正式版 / Java 25** 上完成以下验收：
 
 | 运行组合 | 结果 | 运行检查数 |
 | --- | --- | --- |
 | 客户端，无联动 Mod / Ponder / JEI | PASS | 184 |
-| 客户端，四项联动及 Ponder / CraftTweaker / JEI | PASS | 376 |
+| 客户端，四项联动及 Ponder / CraftTweaker / JEI | PASS | 526 |
 | 专用服务器，无联动 Mod / Ponder | PASS | 101 |
 | 专用服务器，四项联动及 Ponder / CraftTweaker | PASS | 213 |
 
-覆盖六个联动模型、Extra HNN 全部机器及完美模型、真实血魔法祭坛 / 献祭符文 / 催化剂、设定卡防复制、精确生产与耗能、25 模型并行、自动化与满仓缓冲、存档重载、GUI 操作、JEI 避让和 Ponder 播放。完整范围、安装包 SHA-256 和运行报告见 [安装包验收](LEGACY-VERIFICATION.md)；早期移植与 UI 验收见 [详细验证记录](docs/VERIFICATION.md)。
+覆盖六个联动模型、Extra HNN 全部机器及完美模型、真实血魔法祭坛 / 献祭符文 / 催化剂、设定卡防复制、精确生产与耗能、25 模型并行、自动化与满仓缓冲、存档重载、GUI 操作、JEI 配方查询与避让，以及 Ponder 播放。完整范围、安装包 SHA-256 和运行报告见 [安装包验收](LEGACY-VERIFICATION.md)；早期移植与 UI 验收见 [详细验证记录](docs/VERIFICATION.md)。
 
 ## 构建和 CI
 
@@ -187,7 +187,7 @@ bash gradlew --no-daemon :build :reobfJar --console=plain
 python3 tools/verify_legacy_package.py
 ```
 
-当前源码的生产安装包位于 `build/libs/hostile-neural-networks-legacy-6.5.1-cleanroom.4.jar`。Ponder 适配使用同级 `../ponder`，或 bootstrap 下载的 `.legacy-deps/ponder`；发行 jar 不包含该运行库。
+当前源码的生产安装包位于 `build/libs/hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar`。Ponder 适配使用同级 `../ponder`，或 bootstrap 下载的 `.legacy-deps/ponder`；发行 jar 不包含该运行库。
 
 [GitHub Actions](https://github.com/mcyudream/hostile-neural-networks-legacy/actions/workflows/ci.yml) 在 `main` 推送、PR 和手动触发时编译源码、执行 Gradle 检查、重混淆并归档生产包、源码包及校验值。推送与安装包版本一致的 `v*` 标签后，CI 还会：
 
@@ -195,7 +195,7 @@ python3 tools/verify_legacy_package.py
 2. 强制比较生产 jar 与正式运行验收记录中的 SHA-256，并核对四套验收报告。
 3. 全部通过后创建 GitHub Release，上传安装包、源码包和 `SHA256SUMS`。
 
-最新正式发行标签为 `v6.5.1-cleanroom.4`，发行说明保存在 [docs/releases/6.5.1-cleanroom.4.md](docs/releases/6.5.1-cleanroom.4.md)。[主分支构建、标签发布及下载文件核验](docs/releases/6.5.1-cleanroom.4-ci.json)均已通过，正式发行的安装包与运行验收包 SHA-256 一致。CI 构建不能替代客户端和专服运行验收；修改生产包后需重新验收并更新记录。CurseForge / Modrinth 的准备资料见 [发布说明](docs/PUBLISHING.md)，平台状态见 [PUBLICATION.md](PUBLICATION.md)。
+本版标签为 `v6.5.1-cleanroom.5`，发行说明在 [更新记录](docs/releases/6.5.1-cleanroom.5.md)。构建、标签发布及下载文件核验见 [发布状态](PUBLICATION.md)。修改生产包后需重新运行客户端与专服验收并更新记录。CurseForge / Modrinth 的准备资料见 [发布说明](docs/PUBLISHING.md)。
 
 ### 本地运行验证
 

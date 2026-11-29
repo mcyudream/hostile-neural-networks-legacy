@@ -3,7 +3,7 @@ plugins {
     id 'com.cleanroommc.cleanroomgradle'
 }
 group = 'dev.shadowsoffire'
-version = '6.5.1-cleanroom.4'
+version = '6.5.1-cleanroom.5'
 base.archivesName = 'hostile-neural-networks-legacy'
 java { toolchain.languageVersion = JavaLanguageVersion.of(25); withSourcesJar() }
 repositories {

@@ -1,6 +1,21 @@
 # Hostile Neural Networks Legacy 正式基线验收
 
-## 当前正式发行 6.5.1-cleanroom.4
+## 6.5.1-cleanroom.5
+
+- 环境为 Minecraft 1.12.2、Cleanroom 0.4.0 正式版和 Java 25。
+- 生产安装包 `hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar` 的 SHA-256 为 `e37a45503e7f1978ecb750324178b776c64f5cbfcf29991a9bf2725c19fc6d12`。
+- 可选组合使用 Ponder 1.4.0、JEI 4.16.1.302 和锁定版本的四项联动。各组合的 `runtime.json` 记录实际安装包和依赖的哈希。
+
+| 运行组合 | 结果 | 检查数 | 证据 |
+| --- | --- | ---: | --- |
+| client-without-ponder | PASS | 184 | [报告](docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0/client-without-ponder/report.json) |
+| client-with-ponder-jei-integrations | PASS | 526 | [报告](docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0/client-with-ponder-jei-integrations/report.json) |
+| server-without-ponder | PASS | 101 | [报告](docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0/server-without-ponder/report.json) |
+| server-with-ponder-integrations | PASS | 213 | [报告](docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0/server-with-ponder-integrations/report.json) |
+
+JEI 验收覆盖按模型合并制造配方、各产物及数量、按产物反查、已训练模型匹配和服务端同步后增删配方。自定义模型超过 18 份产物时，轮播槽中的每个产物也可反查。见 [中文实机截图](docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0/client-with-ponder-jei-integrations/screenshots/jei-fabrication.png)。
+
+## 历史正式发行 6.5.1-cleanroom.4
 
 日期：2026-11-06。新增不依赖 AE2 的通用外部机器控制 API，供独立 HNN AE2S 附属使用。
 控制期间保护库存与固定产物，保留真实机器的 FE 消耗、进度及用户原有选择。详见 [API 说明](docs/AUTOMATION-API.md)。
