@@ -1,0 +1,51 @@
+{
+  "tag": "v6.5.1-cleanroom.5",
+  "release_url": "https://github.com/mcyudream/hostile-neural-networks-legacy/releases/tag/v6.5.1-cleanroom.5",
+  "release_id": 462119936,
+  "published_at": "2026-11-29T06:24:54Z",
+  "draft": false,
+  "prerelease": false,
+  "latest": true,
+  "commit": "5088dbb2d718f7800883d0fc61780874c1f9163d",
+  "main_ci": "https://github.com/mcyudream/hostile-neural-networks-legacy/actions/runs/46233200757",
+  "main_ci_conclusion": "success",
+  "main_ci_artifact_id": 15298309925,
+  "main_ci_artifact_digest": "sha256:49cd0a8176899cbc7896a1ab46c7bfd599e1c730d8bd2fedd3b196723f44786e",
+  "release_ci": "https://github.com/mcyudream/hostile-neural-networks-legacy/actions/runs/46233308695",
+  "release_ci_conclusion": "success",
+  "release_ci_jobs": {
+    "build": "success",
+    "release": "success"
+  },
+  "verified_sha256": {
+    "hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar": "e37a45503e7f1978ecb750324178b776c64f5cbfcf29991a9bf2725c19fc6d12",
+    "hostile-neural-networks-legacy-6.5.1-cleanroom.5-sources.jar": "b44384eef5a78a55a4bec667e42721cb98b326dc180ff97c9d89d8ec9aa4b4fb"
+  },
+  "assets": [
+    {
+      "id": 807352585,
+      "name": "hostile-neural-networks-legacy-6.5.1-cleanroom.5-sources.jar",
+      "size": 2018843,
+      "browser_download_url": "https://github.com/mcyudream/hostile-neural-networks-legacy/releases/download/v6.5.1-cleanroom.5/hostile-neural-networks-legacy-6.5.1-cleanroom.5-sources.jar",
+      "digest": "sha256:b44384eef5a78a55a4bec667e42721cb98b326dc180ff97c9d89d8ec9aa4b4fb"
+    },
+    {
+      "id": 807352586,
+      "name": "hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar",
+      "size": 2163661,
+      "browser_download_url": "https://github.com/mcyudream/hostile-neural-networks-legacy/releases/download/v6.5.1-cleanroom.5/hostile-neural-networks-legacy-6.5.1-cleanroom.5.jar",
+      "digest": "sha256:e37a45503e7f1978ecb750324178b776c64f5cbfcf29991a9bf2725c19fc6d12"
+    },
+    {
+      "id": 807352587,
+      "name": "SHA256SUMS",
+      "size": 246,
+      "browser_download_url": "https://github.com/mcyudream/hostile-neural-networks-legacy/releases/download/v6.5.1-cleanroom.5/SHA256SUMS",
+      "digest": "sha256:bd6724a06d1bd6d77a8cb93eb653a830664725b47e2236200d931415f5200f52"
+    }
+  ],
+  "checksums_sha256": "bd6724a06d1bd6d77a8cb93eb653a830664725b47e2236200d931415f5200f52",
+  "verified_at": "2026-11-29T06:25:17.532957+00:00",
+  "verified_main_source_sha256": "1576954ccf2003684c037e09c8082895fbfb862befc5aed0317ae51e7c26076a",
+  "runtime_acceptance_root": "docs/verification/6.5.1-cleanroom.5/cleanroom-0.4.0"
+}
