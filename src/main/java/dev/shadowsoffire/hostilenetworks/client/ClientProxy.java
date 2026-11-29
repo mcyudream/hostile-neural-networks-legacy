@@ -2,6 +2,7 @@ package dev.shadowsoffire.hostilenetworks.client;
 
 import com.google.gson.JsonParser;
 import dev.shadowsoffire.hostilenetworks.*;
+import dev.shadowsoffire.hostilenetworks.compat.jei.HNNJei;
 import dev.shadowsoffire.hostilenetworks.data.*;
 import dev.shadowsoffire.hostilenetworks.item.DeepLearnerItem;
 import dev.shadowsoffire.hostilenetworks.tile.*;
@@ -56,7 +57,11 @@ public final class ClientProxy extends CommonProxy {
         LearnerHud.render(stack);
     }
     @Override public void receiveRegistry(String json, NBTTagCompound config) {
-        Minecraft.getMinecraft().addScheduledTask(() -> { ModelRegistry.receive(new JsonParser().parse(json).getAsJsonObject()); HostileConfig.readSync(config); });
+        Minecraft.getMinecraft().addScheduledTask(() -> {
+            ModelRegistry.receive(new JsonParser().parse(json).getAsJsonObject());
+            HostileConfig.readSync(config);
+            if (Loader.isModLoaded("jei")) HNNJei.refreshModels();
+        });
     }
     @Override public Object getClientGuiElement(int id, EntityPlayer player, World world, int x, int y, int z) {
         if (id == 1 || id == 2) return new LearnerScreen(player, id == 1 ? EnumHand.MAIN_HAND : EnumHand.OFF_HAND);
